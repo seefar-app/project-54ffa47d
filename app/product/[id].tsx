@@ -24,7 +24,8 @@ export default function ProductDetail() {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
   const router = useRouter();
-  const user = useAuthStore((s) => s.user)!;
+  const user = useAuthStore((s) => s.user);
+  const userId = user?.id;
   const { products, sellers, favorites, toggleFavorite, addToCart, cart } = useMarketStore();
 
   const product = products.find((p) => p.id === id);
@@ -36,18 +37,22 @@ export default function ProductDetail() {
 
   const isFav = useMemo(
     () =>
-      favorites.some(
-        (f) => f.user_id === user.id && f.target_type === 'product' && f.target_id === id
-      ),
-    [favorites, user.id, id]
+      !!userId &&
+      favorites.some((f) => f.user_id === userId && f.target_type === 'product' && f.target_id === id),
+    [favorites, userId, id]
   );
   const sellerFav = useMemo(
     () =>
+      !!userId &&
       favorites.some(
-        (f) => f.user_id === user.id && f.target_type === 'seller' && f.target_id === seller?.id
+        (f) => f.user_id === userId && f.target_type === 'seller' && f.target_id === seller?.id
       ),
-    [favorites, user.id, seller]
+    [favorites, userId, seller]
   );
+
+  if (!user) {
+    return <View style={{ flex: 1, backgroundColor: colors.background }} />;
+  }
 
   if (!product) {
     return (

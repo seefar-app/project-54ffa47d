@@ -34,7 +34,7 @@ export default function OrderDetail() {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
   const router = useRouter();
-  const user = useAuthStore((s) => s.user)!;
+  const user = useAuthStore((s) => s.user);
   const { orders, sellers, updateOrderStatus, rateOrder } = useMarketStore();
 
   const order = orders.find((o) => o.id === id);
@@ -47,6 +47,10 @@ export default function OrderDetail() {
   const [stars, setStars] = useState(5);
   const [comment, setComment] = useState('');
   const [actionError, setActionError] = useState<string | null>(null);
+
+  if (!user) {
+    return <View style={{ flex: 1, backgroundColor: colors.background }} />;
+  }
 
   if (!order) {
     return (
@@ -63,9 +67,7 @@ export default function OrderDetail() {
   }
 
   const isSeller = user.role === 'seller';
-  const showPhone = isSeller
-    ? true
-    : true;
+  const showPhone = true;
   const step = NEXT_STEP[order.status];
   const canCancel = !isSeller && order.status === 'placed';
   const canRate = !isSeller && order.status === 'delivered' && !order.rated;
