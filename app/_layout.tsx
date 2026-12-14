@@ -1,5 +1,4 @@
 import 'react-native-gesture-handler';
-import '../global.css';
 import React, { useEffect } from 'react';
 import { ActivityIndicator, LayoutAnimation, Platform, UIManager, View } from 'react-native';
 import { Stack, useRouter, useSegments } from 'expo-router';
