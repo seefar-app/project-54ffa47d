@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "project-54ffa47d",
+    "slug": "project-54ffa47d",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "organicmarket",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.organicmarket.app"
+    },
+    "android": {
+      "package": "com.organicmarket.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

@@ -1,0 +1,1128 @@
+{
+  "version": 2,
+  "architecture": {
+    "framework": "Expo (React Native)",
+    "sdkVersion": "~57.0.28",
+    "navigation": "tabs",
+    "styling": "NativeWind (Tailwind CSS)",
+    "stateManagement": "Zustand + React Query"
+  },
+  "files": {
+    "app.json": {
+      "description": "json file",
+      "hash": "906d765eed9384cb4645fe61c11b8664d7b727b8",
+      "describedHash": "906d765eed9384cb4645fe61c11b8664d7b727b8",
+      "analyzedHash": "906d765eed9384cb4645fe61c11b8664d7b727b8",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:53.953Z"
+    },
+    "app/_layout.tsx": {
+      "description": "Root layout that sets up providers, initializes auth, and handles redirects between the auth screens and the main tabs.",
+      "hash": "6be9ed19a813e9323002975ae1b8defec2b99b75",
+      "describedHash": "6be9ed19a813e9323002975ae1b8defec2b99b75",
+      "analyzedHash": "6be9ed19a813e9323002975ae1b8defec2b99b75",
+      "source": "llm",
+      "exports": [
+        "RootLayout"
+      ],
+      "imports": [
+        "global.css"
+      ],
+      "tables": [],
+      "labels": [
+        "Organic Market"
+      ],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(auth)/_layout.tsx": {
+      "description": "Stack layout for the authentication screens, with headers hidden and the theme background applied.",
+      "hash": "33434799db362050e02d7c880bca501f72ac600a",
+      "describedHash": "33434799db362050e02d7c880bca501f72ac600a",
+      "analyzedHash": "33434799db362050e02d7c880bca501f72ac600a",
+      "source": "llm",
+      "exports": [
+        "AuthLayout"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(auth)/login.tsx": {
+      "description": "Login screen where users sign in with an email or phone and password, with demo account shortcuts.",
+      "hash": "19330f609cd4d04bdf85c080c008b298db2a9373",
+      "describedHash": "19330f609cd4d04bdf85c080c008b298db2a9373",
+      "analyzedHash": "19330f609cd4d04bdf85c080c008b298db2a9373",
+      "source": "llm",
+      "exports": [
+        "LoginScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "From the farm,",
+        "to your table.",
+        "Welcome back",
+        "Sign in to order fresh, or manage your harvest.",
+        "Email or phone",
+        "you@example.com",
+        "Password",
+        "Your password",
+        "Log in",
+        "Forgot password?",
+        "Try a demo account (password: password)",
+        "Buyer"
+      ],
+      "route": "/login",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(auth)/signup.tsx": {
+      "description": "Signup screen for creating buyer or seller accounts, including farm details for sellers.",
+      "hash": "0a25dde81c83ed9dc1ada13473ac45f4a97bc635",
+      "describedHash": "0a25dde81c83ed9dc1ada13473ac45f4a97bc635",
+      "analyzedHash": "0a25dde81c83ed9dc1ada13473ac45f4a97bc635",
+      "source": "llm",
+      "exports": [
+        "SignupScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Join the market",
+        "Pick how you will use the app. You can only be one at a tim…",
+        "I want to buy",
+        "I want to sell",
+        "Full name",
+        "Your name",
+        "Email",
+        "you@example.com",
+        "Phone",
+        "+213 555 00 00 00",
+        "Password",
+        "At least 6 characters"
+      ],
+      "route": "/signup",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/_layout.tsx": {
+      "description": "Bottom tab navigator for the main app, loading market data and hiding the Favorites tab from sellers.",
+      "hash": "4280ad4b81e5d205aad5aae989dd7271ed9edc1e",
+      "describedHash": "4280ad4b81e5d205aad5aae989dd7271ed9edc1e",
+      "analyzedHash": "4280ad4b81e5d205aad5aae989dd7271ed9edc1e",
+      "source": "llm",
+      "exports": [
+        "TabsLayout"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/favorites.tsx": {
+      "description": "Favorites tab showing the user's saved products and sellers in a two-tab grid.",
+      "hash": "01394f0a75990d364ca26d6eadc2b4637ab58120",
+      "describedHash": "01394f0a75990d364ca26d6eadc2b4637ab58120",
+      "analyzedHash": "01394f0a75990d364ca26d6eadc2b4637ab58120",
+      "source": "llm",
+      "exports": [
+        "FavoritesScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Favorites",
+        "added to your basket.",
+        "View",
+        "Nothing saved yet",
+        "No saved farms"
+      ],
+      "route": "/favorites",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/index.tsx": {
+      "description": "Home tab that shows a buyer home or seller dashboard depending on the logged-in user's role.",
+      "hash": "0e49fc958a7984f608985f664e0bc2d1846ecd81",
+      "describedHash": "0e49fc958a7984f608985f664e0bc2d1846ecd81",
+      "analyzedHash": "0e49fc958a7984f608985f664e0bc2d1846ecd81",
+      "source": "llm",
+      "exports": [
+        "HomeScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Search tomatoes, honey, eggs",
+        "Recent searches",
+        "Clear all",
+        "Picked at dawn,",
+        "at your door by dusk.",
+        "Heirloom tomatoes from Green Valley Farm, $4.50/kg",
+        "Browse produce",
+        "Certified only",
+        "Nothing matches yet",
+        "Farms near you",
+        "reviews",
+        "Today's sales"
+      ],
+      "route": "/",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/orders.tsx": {
+      "description": "Orders tab listing active, completed, or all orders for the current buyer or seller.",
+      "hash": "fb76fdcd71a4d8caa4b5e38f99db55ac97924c20",
+      "describedHash": "fb76fdcd71a4d8caa4b5e38f99db55ac97924c20",
+      "analyzedHash": "fb76fdcd71a4d8caa4b5e38f99db55ac97924c20",
+      "source": "llm",
+      "exports": [
+        "OrdersScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": "/orders",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/products.tsx": {
+      "description": "Seller tab for managing product listings, including creating, editing, deleting, and adjusting stock.",
+      "hash": "a2e0dc759bb48fb6ae8a92017548793783b7a4b3",
+      "describedHash": "a2e0dc759bb48fb6ae8a92017548793783b7a4b3",
+      "analyzedHash": "a2e0dc759bb48fb6ae8a92017548793783b7a4b3",
+      "source": "llm",
+      "exports": [
+        "ProductsScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "My products",
+        "Add your first product",
+        "Hidden",
+        "Out of stock",
+        "Low stock",
+        "In stock",
+        "Take photo",
+        "Choose from gallery",
+        "Product name",
+        "Heirloom tomatoes",
+        "Price ($)",
+        "4.50"
+      ],
+      "route": "/products",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/(tabs)/profile.tsx": {
+      "description": "Profile tab for viewing and editing account and farm details, notification settings, and logging out.",
+      "hash": "7f054ffb10eff0b02525abe7c8d4231efb8d0d54",
+      "describedHash": "7f054ffb10eff0b02525abe7c8d4231efb8d0d54",
+      "analyzedHash": "7f054ffb10eff0b02525abe7c8d4231efb8d0d54",
+      "source": "llm",
+      "exports": [
+        "ProfileScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Profile",
+        "Edit profile",
+        "Your farm",
+        "No certifications added yet",
+        "reviews)",
+        "Delivery",
+        "Default address",
+        "Notifications",
+        "New orders",
+        "Order updates",
+        "Low stock",
+        "Preferences"
+      ],
+      "route": "/profile",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/cart.tsx": {
+      "description": "Cart screen for reviewing items grouped by seller, choosing delivery and payment, and placing orders.",
+      "hash": "4b6efc9ff78a397d050052b8039119327028c836",
+      "describedHash": "4b6efc9ff78a397d050052b8039119327028c836",
+      "analyzedHash": "4b6efc9ff78a397d050052b8039119327028c836",
+      "source": "llm",
+      "exports": [
+        "CartScreen"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Order placed",
+        "Certified organic",
+        "Track my order",
+        "Keep browsing",
+        "Your basket",
+        "Your basket is empty",
+        "Delivery",
+        "Delivery address",
+        "Where should we bring it?",
+        "Time window",
+        "Note for the farm",
+        "Gate code, ripeness, anything helpful"
+      ],
+      "route": "/cart",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/index.tsx": {
+      "description": "Placeholder entry screen that shows a loading spinner while the root layout decides where to redirect.",
+      "hash": "53d3487dbe02ad3641aae96b743e6d265c0ede07",
+      "describedHash": "53d3487dbe02ad3641aae96b743e6d265c0ede07",
+      "analyzedHash": "53d3487dbe02ad3641aae96b743e6d265c0ede07",
+      "source": "llm",
+      "exports": [
+        "Index"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": "/",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/order/[id].tsx": {
+      "description": "Order detail screen where sellers advance order status or reject orders and buyers view order progress.",
+      "hash": "58860fb5aaaad280456af3e6b180866ab7315068",
+      "describedHash": "58860fb5aaaad280456af3e6b180866ab7315068",
+      "analyzedHash": "58860fb5aaaad280456af3e6b180866ab7315068",
+      "source": "llm",
+      "exports": [
+        "OrderDetail"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Order not found",
+        "Order #",
+        "Placed",
+        "No profile photo provided",
+        "Call",
+        "Open maps",
+        "Items",
+        "x $",
+        "Subtotal",
+        "Delivery",
+        "Total",
+        "Delivery details"
+      ],
+      "route": "/order/[id]",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "app/product/[id].tsx": {
+      "description": "Product detail screen with photo gallery, quantity selection, add-to-cart, and favoriting.",
+      "hash": "d7264d6025e9972eed6748bdd90ed5619e58915c",
+      "describedHash": "d7264d6025e9972eed6748bdd90ed5619e58915c",
+      "analyzedHash": "d7264d6025e9972eed6748bdd90ed5619e58915c",
+      "source": "llm",
+      "exports": [
+        "ProductDetail"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "This product is gone",
+        "Farm fresh",
+        "per",
+        "Harvested",
+        "Availability",
+        "About this harvest",
+        "Certified by",
+        "From the farm",
+        "Added to basket",
+        "in basket"
+      ],
+      "route": "/product/[id]",
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "assets/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.253Z"
+    },
+    "assets/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.254Z"
+    },
+    "assets/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.254Z"
+    },
+    "assets/images/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.255Z"
+    },
+    "assets/images/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.256Z"
+    },
+    "assets/images/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.257Z"
+    },
+    "assets/images/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.258Z"
+    },
+    "assets/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.259Z"
+    },
+    "assets/splash.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.260Z"
+    },
+    "babel.config.js": {
+      "description": "Babel configuration that enables the Expo preset and NativeWind support.",
+      "hash": "84cc377bb42d41e461e30d4d3e5ba61d81998813",
+      "describedHash": "84cc377bb42d41e461e30d4d3e5ba61d81998813",
+      "analyzedHash": "84cc377bb42d41e461e30d4d3e5ba61d81998813",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/CountUp.tsx": {
+      "description": "Text component that animates a number counting up to a target value, with optional prefix and decimals.",
+      "hash": "5dc09f6a8eb4358071ecc43558c611e271900c2d",
+      "describedHash": "5dc09f6a8eb4358071ecc43558c611e271900c2d",
+      "analyzedHash": "5dc09f6a8eb4358071ecc43558c611e271900c2d",
+      "source": "llm",
+      "exports": [
+        "CountUp"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/FloatIn.tsx": {
+      "description": "Wrapper that fades and springs its children into place with an optional delay and distance.",
+      "hash": "a8447335c42e10c53b9624e1f89624b15c36deac",
+      "describedHash": "a8447335c42e10c53b9624e1f89624b15c36deac",
+      "analyzedHash": "a8447335c42e10c53b9624e1f89624b15c36deac",
+      "source": "llm",
+      "exports": [
+        "FloatIn"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/OrganicFloat.tsx": {
+      "description": "Wrapper that gives its children a gentle, continuous swaying drift with a soft entrance animation.",
+      "hash": "31ce93da2a3a1504f0ad5bfdd7a1ac480dbdf1ec",
+      "describedHash": "31ce93da2a3a1504f0ad5bfdd7a1ac480dbdf1ec",
+      "analyzedHash": "31ce93da2a3a1504f0ad5bfdd7a1ac480dbdf1ec",
+      "source": "llm",
+      "exports": [
+        "OrganicFloat"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/ParallaxHeader.tsx": {
+      "description": "Parallax header container and scroll hook that translate, scale, and tilt the header as the user scrolls.",
+      "hash": "689693306bdd120a9b547afbaa9013153797e4dd",
+      "describedHash": "689693306bdd120a9b547afbaa9013153797e4dd",
+      "analyzedHash": "689693306bdd120a9b547afbaa9013153797e4dd",
+      "source": "llm",
+      "exports": [
+        "useScrollY",
+        "ParallaxHeader"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/SwayChip.tsx": {
+      "description": "Chip wrapper that springs into place with a staggered sway based on its index in a list.",
+      "hash": "9737f7f6f7e697bd342af0fe09967253fab4e6ac",
+      "describedHash": "9737f7f6f7e697bd342af0fe09967253fab4e6ac",
+      "analyzedHash": "9737f7f6f7e697bd342af0fe09967253fab4e6ac",
+      "source": "llm",
+      "exports": [
+        "SwayChip"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/motion/useScalePress.ts": {
+      "description": "Hook that returns an animated scale value and press-in/press-out handlers for spring-based press feedback.",
+      "hash": "75fe515b9666ae333584718d01516d02a643900e",
+      "describedHash": "75fe515b9666ae333584718d01516d02a643900e",
+      "analyzedHash": "75fe515b9666ae333584718d01516d02a643900e",
+      "source": "llm",
+      "exports": [
+        "useScalePress"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/LeafBadge.tsx": {
+      "description": "Small green badge with a leaf icon and 'Certified organic' label, with a compact icon-only variant.",
+      "hash": "022ee4515f2855936583d012f60e2205469e3dfe",
+      "describedHash": "022ee4515f2855936583d012f60e2205469e3dfe",
+      "analyzedHash": "022ee4515f2855936583d012f60e2205469e3dfe",
+      "source": "llm",
+      "exports": [
+        "LeafBadge"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "Certified organic"
+      ],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/MakerQuoteBand.tsx": {
+      "description": "Card-style band showing a rotating maker quote with the maker's avatar, name, and farm.",
+      "hash": "1afe9fe4bcf8f82854306a91d9dfd8f4010542da",
+      "describedHash": "1afe9fe4bcf8f82854306a91d9dfd8f4010542da",
+      "analyzedHash": "1afe9fe4bcf8f82854306a91d9dfd8f4010542da",
+      "source": "llm",
+      "exports": [
+        "MakerQuoteBand"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/OfflineBanner.tsx": {
+      "description": "Banner shown only when the market store reports offline, telling the user they are seeing saved products.",
+      "hash": "aa22797fd01ade2208faf847f33d18559de5cd0f",
+      "describedHash": "aa22797fd01ade2208faf847f33d18559de5cd0f",
+      "analyzedHash": "aa22797fd01ade2208faf847f33d18559de5cd0f",
+      "source": "llm",
+      "exports": [
+        "OfflineBanner"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [
+        "You are offline. Showing saved products."
+      ],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/OrderRow.tsx": {
+      "description": "Tappable card row summarizing an order: first item photo, title, item count, relative time, total, and status badge.",
+      "hash": "f7536bc441d11741370f16911cc438a2ccc47bc9",
+      "describedHash": "f7536bc441d11741370f16911cc438a2ccc47bc9",
+      "analyzedHash": "f7536bc441d11741370f16911cc438a2ccc47bc9",
+      "source": "llm",
+      "exports": [
+        "OrderRow"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/ProduceCard.tsx": {
+      "description": "Product grid card with photo, favorite toggle, organic badge, price, and sold-out styling.",
+      "hash": "519ce33375b74c3fa944d8474ae0398a1de44ead",
+      "describedHash": "519ce33375b74c3fa944d8474ae0398a1de44ead",
+      "analyzedHash": "519ce33375b74c3fa944d8474ae0398a1de44ead",
+      "source": "llm",
+      "exports": [
+        "ProduceCard"
+      ],
+      "imports": [
+        "components/shared/LeafBadge"
+      ],
+      "tables": [],
+      "labels": [
+        "Sold out"
+      ],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/ScreenHeader.tsx": {
+      "description": "Screen header with safe-area top padding, title and optional subtitle, optional back button, and a right-side slot.",
+      "hash": "a2c68d299cbc394ebbed71616b9307f1a796e534",
+      "describedHash": "a2c68d299cbc394ebbed71616b9307f1a796e534",
+      "analyzedHash": "a2c68d299cbc394ebbed71616b9307f1a796e534",
+      "source": "llm",
+      "exports": [
+        "ScreenHeader"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/shared/SeasonChips.tsx": {
+      "description": "Horizontal scrollable row of category filter chips that highlights the selected category.",
+      "hash": "479106ec2d71700b05eeabb665c688f9a28f7a89",
+      "describedHash": "479106ec2d71700b05eeabb665c688f9a28f7a89",
+      "analyzedHash": "479106ec2d71700b05eeabb665c688f9a28f7a89",
+      "source": "llm",
+      "exports": [
+        "SeasonChips"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Avatar.tsx": {
+      "description": "Circular avatar that shows a remote image or falls back to the name's initials.",
+      "hash": "0b0acf0bd6fc640f710c5b2b66b04c35c12c6322",
+      "describedHash": "0b0acf0bd6fc640f710c5b2b66b04c35c12c6322",
+      "analyzedHash": "0b0acf0bd6fc640f710c5b2b66b04c35c12c6322",
+      "source": "llm",
+      "exports": [
+        "Avatar"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Badge.tsx": {
+      "description": "Small pill label whose colors and text come from an order status or explicit props.",
+      "hash": "358336ec6734cf06186771d655942eca9ec2ab44",
+      "describedHash": "358336ec6734cf06186771d655942eca9ec2ab44",
+      "analyzedHash": "358336ec6734cf06186771d655942eca9ec2ab44",
+      "source": "llm",
+      "exports": [
+        "Badge"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/BottomSheet.tsx": {
+      "description": "Modal bottom sheet with a fade backdrop, spring slide-in animation, optional title, and safe-area padding.",
+      "hash": "10994485d30a827fecf56a193d388a81ea56ff46",
+      "describedHash": "10994485d30a827fecf56a193d388a81ea56ff46",
+      "analyzedHash": "10994485d30a827fecf56a193d388a81ea56ff46",
+      "source": "llm",
+      "exports": [
+        "BottomSheet"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Button.tsx": {
+      "description": "Themed pressable button with primary, secondary, outline, ghost, and destructive variants, haptics, loading, and icon support.",
+      "hash": "66662cf75f2b353a3d49e4649ad2975afa718a81",
+      "describedHash": "66662cf75f2b353a3d49e4649ad2975afa718a81",
+      "analyzedHash": "66662cf75f2b353a3d49e4649ad2975afa718a81",
+      "source": "llm",
+      "exports": [
+        "Button",
+        "IconButton"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Card.tsx": {
+      "description": "The app's shared card container with hairline border, 22px radius, optional press scale, and tint.",
+      "hash": "eae23befcbc2503d87f4d1ce2bea08a4e0e548ec",
+      "describedHash": "eae23befcbc2503d87f4d1ce2bea08a4e0e548ec",
+      "analyzedHash": "eae23befcbc2503d87f4d1ce2bea08a4e0e548ec",
+      "source": "llm",
+      "exports": [
+        "Card"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/EmptyState.tsx": {
+      "description": "Centered empty-state view with icon, text, and optional action button, plus an ErrorState wrapper with retry.",
+      "hash": "78a70a8b35530ceb73dcbd3c237dad5de76e2fb0",
+      "describedHash": "78a70a8b35530ceb73dcbd3c237dad5de76e2fb0",
+      "analyzedHash": "78a70a8b35530ceb73dcbd3c237dad5de76e2fb0",
+      "source": "llm",
+      "exports": [
+        "EmptyState",
+        "ErrorState"
+      ],
+      "imports": [
+        "components/ui/Button"
+      ],
+      "tables": [],
+      "labels": [
+        "Something went wrong"
+      ],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Input.tsx": {
+      "description": "Themed text input with optional label, icon, error styling, focus border, and password visibility toggle.",
+      "hash": "fad19820df9fdd86056da23cdeff05b8df6e12b6",
+      "describedHash": "fad19820df9fdd86056da23cdeff05b8df6e12b6",
+      "analyzedHash": "fad19820df9fdd86056da23cdeff05b8df6e12b6",
+      "source": "llm",
+      "exports": [
+        "Input"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/Skeleton.tsx": {
+      "description": "Pulsing loading placeholder block, plus a grid skeleton that mimics the produce card layout.",
+      "hash": "7dad29ef4ba408ff036584c172bd7ac30110840f",
+      "describedHash": "7dad29ef4ba408ff036584c172bd7ac30110840f",
+      "analyzedHash": "7dad29ef4ba408ff036584c172bd7ac30110840f",
+      "source": "llm",
+      "exports": [
+        "Skeleton",
+        "ProduceGridSkeleton"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "components/ui/StatusTimeline.tsx": {
+      "description": "Order status timeline showing progress through the delivery flow, or a rejected/cancelled state with reason.",
+      "hash": "99fd253c92de8b16371dc1e53be18be8d8e661b9",
+      "describedHash": "99fd253c92de8b16371dc1e53be18be8d8e661b9",
+      "analyzedHash": "99fd253c92de8b16371dc1e53be18be8d8e661b9",
+      "source": "llm",
+      "exports": [
+        "StatusTimeline"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "constants/Colors.ts": {
+      "description": "Light and dark theme color palettes and the order status color and label mapping.",
+      "hash": "d3ad04fb6d8ac00737ca113bffa25cc79d5699ff",
+      "describedHash": "d3ad04fb6d8ac00737ca113bffa25cc79d5699ff",
+      "analyzedHash": "d3ad04fb6d8ac00737ca113bffa25cc79d5699ff",
+      "source": "llm",
+      "exports": [
+        "Colors",
+        "STATUS_COLORS"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "constants/mockData.ts": {
+      "description": "Mock seed data for categories, sellers, products, orders, notifications, delivery windows, quotes, and images.",
+      "hash": "166dffb3ef58435a2e9992da1f0994a6663feece",
+      "describedHash": "166dffb3ef58435a2e9992da1f0994a6663feece",
+      "analyzedHash": "166dffb3ef58435a2e9992da1f0994a6663feece",
+      "source": "llm",
+      "exports": [
+        "CATEGORIES",
+        "SELLER_USERS",
+        "SELLERS",
+        "PRODUCTS",
+        "DEMO_BUYER",
+        "DEMO_ORDERS",
+        "SEED_NOTIFICATIONS",
+        "DELIVERY_WINDOWS",
+        "STORY_QUOTES",
+        "HERO_IMAGES",
+        "DELIVERY_FEE"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "expo-env.d.ts": {
+      "description": "Expo-generated type reference file; its header says not to edit it and it should be git-ignored.",
+      "hash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "describedHash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "analyzedHash": "d4f8cc7190acbb0ccbd997ce4eed555f3fa381e6",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "hooks/useColorScheme.ts": {
+      "description": "Re-exports React Native's useColorScheme hook to provide the device's current light or dark color scheme.",
+      "hash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "describedHash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "analyzedHash": "d86d753a9591a5894e8fbf3f4084cdf8637e312c",
+      "source": "llm",
+      "exports": [
+        "useColorScheme"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "hooks/useTheme.ts": {
+      "description": "Hook returning the active theme colors and an isDark flag based on the device color scheme.",
+      "hash": "305564e548af823f08f473584f3d82ac3c6b4062",
+      "describedHash": "305564e548af823f08f473584f3d82ac3c6b4062",
+      "analyzedHash": "305564e548af823f08f473584f3d82ac3c6b4062",
+      "source": "llm",
+      "exports": [
+        "useTheme"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "metro.config.js": {
+      "description": "Metro bundler configuration that wraps the Expo default config with NativeWind and points it at global.css.",
+      "hash": "79418d9e6401030ba111477e58f6dec01a0e34d5",
+      "describedHash": "79418d9e6401030ba111477e58f6dec01a0e34d5",
+      "analyzedHash": "79418d9e6401030ba111477e58f6dec01a0e34d5",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "nativewind-env.d.ts": {
+      "description": "TypeScript declaration file that adds NativeWind type references for className support.",
+      "hash": "7fa30f1e7dba7a511733f923c59379ffa08ef606",
+      "describedHash": "7fa30f1e7dba7a511733f923c59379ffa08ef606",
+      "analyzedHash": "7fa30f1e7dba7a511733f923c59379ffa08ef606",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "package.json": {
+      "description": "json file",
+      "hash": "f6755d6a5e3461ac741c17434e9c2858b8351be2",
+      "describedHash": "f6755d6a5e3461ac741c17434e9c2858b8351be2",
+      "analyzedHash": "f6755d6a5e3461ac741c17434e9c2858b8351be2",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.353Z"
+    },
+    "store/useAuthStore.ts": {
+      "description": "Zustand store managing user authentication, sessions, signup, login, and profile updates with AsyncStorage persistence.",
+      "hash": "92c605d17e1de12e06741b35835cf70cb99a6230",
+      "describedHash": "92c605d17e1de12e06741b35835cf70cb99a6230",
+      "analyzedHash": "92c605d17e1de12e06741b35835cf70cb99a6230",
+      "source": "llm",
+      "exports": [
+        "useAuthStore"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "store/useMarketStore.ts": {
+      "description": "Zustand store holding market state for products, sellers, cart, favorites, orders, and notifications.",
+      "hash": "c67317e29e84a621f091b6a642300dc1fc24568b",
+      "describedHash": "c67317e29e84a621f091b6a642300dc1fc24568b",
+      "analyzedHash": "c67317e29e84a621f091b6a642300dc1fc24568b",
+      "source": "llm",
+      "exports": [
+        "useMarketStore"
+      ],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "tailwind.config.js": {
+      "description": "Tailwind configuration for NativeWind, defining content paths for app and components and the NativeWind preset.",
+      "hash": "83c0e212a31657a97c4115792443f408cd969110",
+      "describedHash": "83c0e212a31657a97c4115792443f408cd969110",
+      "analyzedHash": "83c0e212a31657a97c4115792443f408cd969110",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    },
+    "tsconfig.json": {
+      "description": "json file",
+      "hash": "95e517827f3b43c60dda1150352626e0363f28c3",
+      "describedHash": "95e517827f3b43c60dda1150352626e0363f28c3",
+      "analyzedHash": "95e517827f3b43c60dda1150352626e0363f28c3",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:03:54.401Z"
+    },
+    "types/index.ts": {
+      "description": "Shared TypeScript type definitions for users, sellers, products, orders, notifications, and related domain models.",
+      "hash": "dab08b2590a6a82c02b03a4bcc2fef8b91f37ea6",
+      "describedHash": "dab08b2590a6a82c02b03a4bcc2fef8b91f37ea6",
+      "analyzedHash": "dab08b2590a6a82c02b03a4bcc2fef8b91f37ea6",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-14T16:04:08.744Z"
+    }
+  },
+  "decisions": [],
+  "knownIssues": [],
+  "designTokens": {
+    "theme": "Earthy Organic",
+    "style": "earthy-organic",
+    "mood": "natural, warm, grounded, handcrafted",
+    "colors": {
+      "primary": "olive-700",
+      "secondary": "sand-100",
+      "accent": "amber-700",
+      "background": "sand",
+      "primaryHex": "#4d7c0f",
+      "secondaryHex": "#e7dfd2",
+      "accentHex": "#b45309",
+      "backgroundHex": "#f3ede4",
+      "textHex": "#2f3a1f",
+      "accentUsage": "one-accent",
+      "tileColors": [
+        "#e9f0d8",
+        "#f6e7cf",
+        "#eadfd0",
+        "#dfe8dc"
+      ]
+    },
+    "gradients": [
+      "#4d7c0f",
+      "#65a30d"
+    ],
+    "archetypeId": "earthy-organic",
+    "family": "commerce",
+    "canvasMode": "light",
+    "secondaryScreens": {
+      "detail": "Product detail: a rounded photo (not edge-to-edge) on the sand canvas, a maker row with avatar, an origin chip, weight / price row, a story paragraph and an olive pill CTA.",
+      "list": "Lists are cream rounded rows with a round photo thumbnail, title, origin line and a right-aligned price.",
+      "form": "Forms use cream rounded inputs with hairline borders, an olive focus ring, chip selectors for options, an olive pill CTA.",
+      "onboarding": "Sand canvas with a rounded organic photo card and a leaf icon, warm two-line headline, olive pill."
+    },
+    "skeleton": [
+      "header-status-leaf-avatar",
+      "organic-photo-hero-rounded",
+      "season-chips-row",
+      "produce-cards-grid-2col",
+      "story-band-maker-quote",
+      "docked-tabs"
+    ],
+    "header": "status-avatar",
+    "hero": "photo-with-overlay",
+    "navigation": {
+      "style": "docked-tabs",
+      "tabCount": 4,
+      "centerAction": null,
+      "labels": true
+    },
+    "surface": {
+      "canvas": "sand",
+      "canvasHex": "#f3ede4",
+      "card": "bg-[#fbf8f3] rounded-[22px]",
+      "cardHex": "#fbf8f3",
+      "radius": 22,
+      "shadow": "none",
+      "border": "hairline #e7dfd2",
+      "blur": false
+    },
+    "typography": {
+      "display": "text-3xl font-semibold tracking-tight text-[#2f3a1f]",
+      "heading": "text-lg font-semibold",
+      "body": "text-sm text-[#5b5546]",
+      "label": "text-xs font-medium text-[#8a8270]",
+      "fontStrategy": "system",
+      "notes": "Warm neutrals everywhere; olive is the only saturated colour. Copy is sentence case and human (\"From the Mitidja farms\")."
+    },
+    "imagery": "photo",
+    "avoid": [
+      "No pure white canvas and no cool grays; everything is warm sand / cream.",
+      "No neon or saturated blue / purple.",
+      "No hard geometric brutalist borders; corners stay soft (20-24pt)."
+    ],
+    "motionTier": "expressive",
+    "signatureMoment": "The hero card drifts in with a slow organic float and the category chips sway into place.",
+    "composition": {
+      "id": "archetype:earthy-organic",
+      "name": "Earthy Organic",
+      "layoutId": "archetype",
+      "interactionId": "archetype",
+      "fallback": true,
+      "task": "order",
+      "entryAudience": "customer",
+      "customerTask": "Browse certified organic products, save favorites, and place and track an order",
+      "staffTask": "Receive incoming orders, review buyer details, and update order status through delivery",
+      "arrange": "",
+      "interact": ""
+    }
+  },
+  "dependencies": {},
+  "conversationLog": [
+    {
+      "summary": "Initial generation: project-54ffa47d — create a mobile app for display organic food that hase two actors,sallers and bayers, the two must h",
+      "timestamp": "2026-12-14T16:03:53.933Z"
+    }
+  ],
+  "turns": [],
+  "preferences": [],
+  "pendingClarification": null,
+  "clarifications": [],
+  "pendingModules": [],
+  "metadata": {
+    "createdAt": "2026-12-14T16:03:53.933Z",
+    "lastUpdated": "2026-12-14T16:04:08.746Z",
+    "projectName": "project-54ffa47d",
+    "platform": "react-native",
+    "originalPrompt": "create a mobile app for display organic food that hase two actors,sallers and bayers, the two must hase own access and own intefrace and the sallers must recive orders and see the client info(name,phone,adress,photo if provided) and bayer must see and track orders, saller info product, favories ",
+    "generationSummary": "## project-54ffa47d - Production React Native App\n\n**App Type**: marketplace (two-sided organic food marketplace: Buyers and Sellers)\n**Tech Stack**: Expo SDK ~57.0.28, React Native 0.86.3, Expo Router, NativeWind, Zustand\n\n### Implemented Screens\n- app/index.tsx: splash, routes by stored session and role\n- app/(auth)/login.tsx: email or phone and password login, visible error text\n- app/(auth)/signup.tsx: role selection (buyer or seller), account and role-specific onboarding details\n- app/(tabs)/index.tsx: role-aware home (buyer browse with season chips and produce grid; seller dashboard with revenue and incoming orders)\n- app/(tabs)/orders.tsx: buyer order tracking list or seller order queue, with status filter chips\n- app/(tabs)/favorites.tsx: buyer saved products and sellers, quick add to cart\n- app/(tabs)/products.tsx: seller catalogue management (add, edit, hide, delete) with stock controls\n- app/(tabs)/profile.tsx: role-aware profile, farm details, notification and privacy settings, logout\n- app/order/[id].tsx: order detail; buyer sees tracking timeline and seller contact, seller sees client info and status actions\n- app/product/[id].tsx: product detail with seller card, quantity selector, favorite toggle, add to cart\n- app/cart.tsx: multi-seller cart and checkout (address, window, note, payment method)\n\n### Key Files & Responsibilities\n- types/index.ts: all domain interfaces\n- constants/Colors.ts: Earthy Organic palette, light and dark\n- constants/mockData.ts: realistic sellers, products, seed orders\n- store/useAuthStore.ts: auth with isInitializing and isSubmitting split\n- store/useMarketStore.ts: products, cart, favorites, orders, notifications; async actions that mirror future DB calls\n- components/ui/*: Button, Card, Input, Avatar, Badge, Skeleton, EmptyState, BottomSheet, StatusTimeline\n- components/shared/*: ProduceCard, SeasonChips, MakerQuoteBand, LeafBadge, OrderRow, ScreenHeader\n- components/motion/*: ParallaxHeader, FloatIn, useScalePress, CountUp\n- hooks/useTheme.ts: theme tokens\n\n### Design Tokens Applied\n- Theme: Earthy Organic (archetype: earthy-organic)\n- Structure: status-avatar header, rounded photo hero with overlay, season chips, 2-column produce grid, maker quote band, docked tabs\n- Colors: primary olive #4d7c0f, secondary sand #e7dfd2, accent amber #b45309, canvas sand #f3ede4, cards cream #fbf8f3, text #2f3a1f\n- Typography: system fonts; display 30pt semibold tracking-tight; heading 18pt semibold; body 14pt; label 12pt\n- Spacing/Radius: 22pt card radius, hairline #e7dfd2 borders, no shadows, 20pt page padding\n\n### Important Patterns & Conventions\n- State management: Zustand stores; all data access through async store actions\n- Navigation: Expo Router with (auth) and (tabs) groups; root layout owns all auth redirects\n- Styling: NativeWind classes with inline style for palette values\n- Animation: built-in Animated API and LayoutAnimation only\n- Data: mock data shaped like flat DB rows with UUID ids from expo-crypto\n\n### Implemented Features\n- Role-based signup, login, and role-routed home\n- Buyer browse, search, category and organic filter, product detail, favorites, cart, checkout, order tracking, cancel, rating\n- Seller dashboard, order queue, order actions with status flow, product CRUD, stock management, low-stock alert\n- Simulated real-time order and notification updates\n- Mocked card and cash-on-delivery payment, empty, loading, and error states\n\n### How to Run\n```bash\ncd project-54ffa47d\nnpm install\nnpx expo start\n```"
+  }
+}
